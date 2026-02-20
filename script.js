@@ -1,0 +1,9 @@
+const monthName=document.querySelector(".month");
+const dayName=document.querySelector(".day");
+const date=document.querySelector(".date");
+const year=document.querySelector(".year");
+let currentDate=new Date();
+monthName.innerHTML=currentDate.toLocaleString("EN-us",{month:"long"});
+dayName.innerHTML=currentDate.toLocaleString("en-US",{weekday:"long"});
+date.innerHTML=currentDate.getDate();
+year.innerHTML=currentDate.getFullYear();
